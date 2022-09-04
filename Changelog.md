@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.5.0](https://github.com/SupaStuff/game-mods/compare/v1.4.6...v1.5.0) (2022-09-04)
+
+
+### Features
+
+* add chat util class and use it to send system messages about plugin reloads ([38d3ab0](https://github.com/SupaStuff/game-mods/commit/38d3ab083136815a89d931503e1be5d4c2565f69))
+
+
+### Bug Fixes
+
+* fail to copy quieter ([2cfadff](https://github.com/SupaStuff/game-mods/commit/2cfadff919a4beac4c8cfa53e6651728bb13a41c))
+* make updateAddresses a module to prevent unnecessary rebuilds ([6d3e0f4](https://github.com/SupaStuff/game-mods/commit/6d3e0f42984983d347d10d74c268f7a6414d0ae4))
+* toggle HUD only on isActive change ([f6f0d04](https://github.com/SupaStuff/game-mods/commit/f6f0d04c008645fa508125a51af2e2d5062a8477))
+
 ### [1.4.5](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.4...v1.4.5) (2021-06-29)
 
 
