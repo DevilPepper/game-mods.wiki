@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.5.8](https://github.com/DevilPepper/game-mods/compare/v1.5.7...v1.5.8) (2023-12-31)
+
+
+### Bug Fixes
+
+* update addresses ([de68e66](https://github.com/DevilPepper/game-mods/commit/de68e660db7700f55cc0f225f146b5478da2b617))
+
 ## [1.5.0](https://github.com/SupaStuff/game-mods/compare/v1.4.6...v1.5.0) (2022-09-04)
 
 
